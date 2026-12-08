@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "madder-and-gold",
+    "name": "Madder & Gold",
+    "mood": "Occasion",
+    "tone": "Oxblood",
+    "image": "sample1",
+    "alt": "Folded oxblood saree edged with a fine gold border",
+    "description": "A narrow gold edge traces the deep red folds. Let that single bright line frame the shoulder, then echo its warmth with a small pair of earrings.",
+    "sample": true,
+    "newArrival": false
+  },
+  {
+    "slug": "courtyard-check",
+    "name": "Courtyard Check",
+    "mood": "Everyday",
+    "tone": "Pistachio",
+    "image": "sample2",
+    "alt": "Pistachio green checked saree on a terracotta plinth",
+    "description": "Fine checks give the soft green field a sense of scale. A plain blouse picks up the darker line in the grid and keeps the pattern in focus.",
+    "sample": true,
+    "newArrival": false
+  },
+  {
+    "slug": "midnight-line",
+    "name": "Midnight Line",
+    "mood": "Contemporary",
+    "tone": "Indigo",
+    "image": "sample3",
+    "alt": "Indigo saree with silver pinstripes on a limestone pedestal",
+    "description": "Slender silver lines draw the eye along the indigo drape. Try a clean shoulder pleat and one brushed-metal cuff to carry the line through.",
+    "sample": true,
+    "newArrival": false
+  }
+]

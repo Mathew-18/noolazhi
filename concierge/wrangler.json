@@ -1,0 +1,19 @@
+{
+  "name": "noolazhi-concierge",
+  "main": "worker.mjs",
+  "compatibility_date": "2025-09-01",
+  "vars": {
+    "ALLOWED_ORIGIN": "https://YOUR-ACCOUNT.github.io",
+    "OPENAI_MODEL": "gpt-4o-mini"
+  },
+  "ratelimits": [
+    {
+      "name": "CHAT_LIMIT",
+      "namespace_id": "1001",
+      "simple": {
+        "limit": 8,
+        "period": 60
+      }
+    }
+  ]
+}
